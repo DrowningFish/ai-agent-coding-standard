@@ -4,7 +4,7 @@
 
 ## 1. 框架选择
 
-- 新项目选择 Vue 3 或 React 作为唯一主框架，并记录在 project-rules.md；同一应用不混用两个框架。
+- 新项目选择 Vue 3 或 React 作为唯一主框架，并记录在 [project-rules.md](../project-rules.md)；同一应用不混用两个框架。
 - 默认 TypeScript；同一应用只用一套 UI 组件库和样式体系。
 
 ## 2. 通用原则

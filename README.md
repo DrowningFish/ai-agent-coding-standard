@@ -11,12 +11,12 @@
 
 | 文件 | 内容 | 加载方式 |
 | --- | --- | --- |
-| `AGENTS.md` | 核心规则：原则、任务分流、文档、验证、安全、技术底线 | 每轮必读 |
-| `agent-spec/project-rules.md` | 项目特有约束（填写模板） | 开始任务时查看 |
-| `agent-spec/workflow.md` | 上下文发现、实施、审查、验证、文档格式、交接、产物交付 | 按需 |
-| `agent-spec/standards/backend-java.md` | Java/Spring 结构、注释、数据库批量、日志、测试 | Java 项目 |
-| `agent-spec/standards/frontend.md` | Vue/React 结构、异步竞态、测试 | 前端项目 |
-| `agent-spec/standards/api.md` | 接口设计、响应、错误码、安全 | 涉及接口时 |
+| [AGENTS.md](AGENTS.md) | 核心规则：原则、任务分流、文档、验证、安全、技术底线 | 每轮必读 |
+| [agent-spec/project-rules.md](agent-spec/project-rules.md) | 项目特有约束（填写模板） | 开始任务时查看 |
+| [agent-spec/workflow.md](agent-spec/workflow.md) | 上下文发现、实施、审查、验证、文档格式、交接、产物交付 | 按需 |
+| [agent-spec/standards/backend-java.md](agent-spec/standards/backend-java.md) | Java/Spring 结构、注释、数据库批量、日志、测试 | Java 项目 |
+| [agent-spec/standards/frontend.md](agent-spec/standards/frontend.md) | Vue/React 结构、异步竞态、测试 | 前端项目 |
+| [agent-spec/standards/api.md](agent-spec/standards/api.md) | 接口设计、响应、错误码、安全 | 涉及接口时 |
 
 ## 设计要点
 

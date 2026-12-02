@@ -5,7 +5,7 @@
 | 文件 | 何时阅读 |
 | --- | --- |
 | [project-rules.md](agent-spec/project-rules.md) | 开始任务时查看项目特有约束（可能部分未填写） |
-| [workflow.md](agent-spec/workflow.md) | 写方案、较大修改、审查、验证、写文档、交接或打包时 |
+| [workflow.md](agent-spec/workflow.md) | 写方案、较大修改、审查、验证、写文档、交接、打包或涉及协作与外部工具边界时 |
 | [backend-java.md](agent-spec/standards/backend-java.md) | 修改 Java 后端 |
 | [frontend.md](agent-spec/standards/frontend.md) | 修改 Vue/React 前端 |
 | [api.md](agent-spec/standards/api.md) | 新增或修改接口契约 |
@@ -93,4 +93,4 @@ Windows 下优先使用 Git Bash 和 Bash 脚本，脚本使用 UTF-8 编码和 
 
 ## 11. 交付回复
 
-交付前审查最终差异，排除调试残留、临时文件、敏感信息和无关格式改动，确认调用方、接口、文档与实现一致。回复至少说明：实际改动、真实验证结果、未验证或阻塞事项、需要用户决策的事项（没有则不写）。部分完成不得写成全部完成。
+交付前审查最终差异，排除调试残留、临时文件、敏感信息和无关格式改动，确认调用方、接口、文档与实现一致。回复至少说明：实际改动、真实验证结果、未验证或阻塞事项、需要用户决策的事项（没有则不写）。有产物要求时按 [workflow.md](agent-spec/workflow.md) §7 生成并校验，报告基准、范围、路径、使用说明和校验值。部分完成不得写成全部完成。
